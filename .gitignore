@@ -1,0 +1,26 @@
+# Downloaded data (large, and subject to the providers' terms): see data/README.md
+data/*
+!data/README.md
+
+# Gene lists you download: see genesets/README.md
+genesets/*
+!genesets/README.md
+
+# Outputs (regenerate with the scripts)
+results/
+results_primary/
+results_starter/
+figures/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
